@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.bkup
+hall_of_fame_*.csv.bkup
